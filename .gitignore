@@ -1,0 +1,9 @@
+# Ignore the secret key
+Secrets.h
+
+# Ignore heavy build folders
+cmake-build-debug/
+.idea/
+vcpkg_installed/
+*.exe
+*.obj
